@@ -1,0 +1,8 @@
+{
+  "name": "Remix VoltClass - Electrochemical Battery Learning Platform",
+  "description": "Nền tảng học tập điện hóa và pin tương tác song ngữ (Việt - Anh) với phòng thí nghiệm ảo Daniell Cell và công cụ lắp ráp pin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
